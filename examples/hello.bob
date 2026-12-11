@@ -1,0 +1,4 @@
+show *outline*
+
+outline("Hello from BOB!")
+outline("Python library connected!")

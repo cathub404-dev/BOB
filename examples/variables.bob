@@ -1,0 +1,9 @@
+show *outline*
+
+box name = "BOB"
+wave gravity = 9.81
+cake age = 15
+
+outline(name)
+outline(gravity)
+outline(age)

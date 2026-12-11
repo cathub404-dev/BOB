@@ -1,0 +1,18 @@
+bob
+color_test
+*.o
+*.a
+*.so
+*.exe
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+*.bak
+.vscode/
+.idea/
+
+# Local test binary
+color_test

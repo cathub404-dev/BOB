@@ -1,0 +1,10 @@
+show *outline*
+show *cclt*
+
+cake a = 10
+cake b = 5
+
+outline(cclt.add(a, b))
+outline(cclt.sub(a, b))
+outline(cclt.mul(a, b))
+outline(cclt.div(a, b))
